@@ -1,0 +1,7 @@
+{
+    "scripts": [
+        "create path (sling:OrderedFolder) /content/dam/globalsites",
+        "create path (nt:unstructured) /content/dam/globalsites/jcr:content",
+        "set properties on /content/dam/globalsites/jcr:content\n  set cq:conf{String} to /conf/globalsites\n  set jcr:title{String} to \"Global Sites\"\nend"
+    ]
+}

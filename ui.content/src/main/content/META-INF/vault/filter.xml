@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/globalsites" mode="merge"/>
+    <filter root="/content/globalsites" mode="merge"/>
+    <filter root="/content/dam/globalsites" mode="merge">
+        <exclude pattern="/content/dam/globalsites(/.*)?"/>
+        <include pattern="/content/dam/globalsites/jcr:content(/.*)?"/>
+    </filter>
+    <filter root="/content/dam/globalsites/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/globalsites" mode="merge"/>
+</workspaceFilter>
