@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        cq:tags="[globalsites:category,globalsites:audience,globalsites:region,globalsites:product]"
+        cq:template="/conf/globalsites/settings/wcm/templates/page-content"
+        jcr:primaryType="cq:PageContent"
+        jcr:title="Taxonomy"
+        locale="ca-fr"
+        taxonomyRoot="/content/cq:tags/globalsites"
+        sling:resourceType="globalsites/components/page"/>
+</jcr:root>

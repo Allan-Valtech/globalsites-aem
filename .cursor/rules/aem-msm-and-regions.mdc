@@ -1,0 +1,20 @@
+---
+description: Enforce MSM blueprint and regional live-copy structure
+alwaysApply: true
+---
+
+# MSM and Regional Site Map
+
+- Content root: `/content/globalsites`.
+- Blueprint source: `/content/globalsites/language-masters/en`.
+- Regional live copies:
+  - `/content/globalsites/us/{en,es}`
+  - `/content/globalsites/ca/{en,fr}`
+  - `/content/globalsites/latam/{en,es,pt,zh,de}`
+
+# Authoring Constraints
+
+- Treat blueprint updates as source-of-truth changes for MSM.
+- Keep live-copy changes rollout-safe and region/language-scoped.
+- When adding pages/components/config, mirror structure under the correct region and locale.
+- Keep translation configs/projects, workflows, tags/taxonomies, and `/conf` policies consistent with site hierarchy.

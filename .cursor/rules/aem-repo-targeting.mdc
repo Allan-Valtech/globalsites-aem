@@ -1,0 +1,18 @@
+---
+description: Route edits to the correct AEM repo artifacts
+alwaysApply: true
+---
+
+# AEM Repo Targeting
+
+- Work in this repository (`globalsites-aem`) for AEMaaCS local SDK tasks.
+- Prefer editing AEM package files under:
+  - `ui.content/src/main/content/jcr_root/**`
+  - `ui.apps/src/main/content/jcr_root/**`
+  - `ui.config/src/main/content/jcr_root/**`
+- Prioritize AEM artifacts: `.content.xml`, OSGi configs, `/conf` settings, policies, workflows, and tags.
+- Avoid unrelated changes outside the requested AEM scope.
+
+# Local Deploy
+
+- Use `mvn clean install -PautoInstallSinglePackage` to deploy to local author.

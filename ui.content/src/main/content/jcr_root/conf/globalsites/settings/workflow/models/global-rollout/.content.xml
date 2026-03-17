@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        cq:template="/libs/settings/workflow/model"
+        jcr:primaryType="cq:PageContent"
+        jcr:title="Global Rollout"
+        sling:resourceType="cq/workflow/components/pages/model">
+        <model
+            description="Global rollout workflow for author, translation, legal, and preview publish."
+            jcr:primaryType="cq:WorkflowModel"
+            title="Global Rollout">
+            <metaData
+                cq:stages="[Author Submit,Translation Check,Legal Review,Publish to Preview]"
+                jcr:primaryType="nt:unstructured"/>
+            <nodes jcr:primaryType="nt:unstructured">
+                <start
+                    jcr:primaryType="nt:unstructured"
+                    title="Flow Start"
+                    type="START">
+                    <metaData jcr:primaryType="nt:unstructured"/>
+                </start>
+                <author_submit
+                    jcr:primaryType="nt:unstructured"
+                    title="Author Submit"
+                    type="PARTICIPANT">
+                    <metaData
+                        PARTICIPANT="administrators"
+                        jcr:primaryType="nt:unstructured"/>
+                </author_submit>
+                <translation_check
+                    jcr:primaryType="nt:unstructured"
+                    title="Translation Check"
+                    type="PARTICIPANT">
+                    <metaData
+                        PARTICIPANT="administrators"
+                        jcr:primaryType="nt:unstructured"/>
+                </translation_check>
+                <legal_review
+                    jcr:primaryType="nt:unstructured"
+                    title="Legal Review"
+                    type="PARTICIPANT">
+                    <metaData
+                        PARTICIPANT="administrators"
+                        jcr:primaryType="nt:unstructured"/>
+                </legal_review>
+                <publish_to_preview
+                    jcr:primaryType="nt:unstructured"
+                    title="Publish to Preview"
+                    type="PROCESS">
+                    <metaData
+                        PROCESS="com.day.cq.wcm.workflow.process.ActivatePageProcess"
+                        PROCESS_ARGS="agentId=preview"
+                        jcr:primaryType="nt:unstructured"/>
+                </publish_to_preview>
+                <end
+                    jcr:primaryType="nt:unstructured"
+                    title="Flow End"
+                    type="END">
+                    <metaData jcr:primaryType="nt:unstructured"/>
+                </end>
+            </nodes>
+            <transitions jcr:primaryType="nt:unstructured">
+                <start_to_author_submit
+                    from="start"
+                    jcr:primaryType="nt:unstructured"
+                    to="author_submit"/>
+                <author_submit_to_translation_check
+                    from="author_submit"
+                    jcr:primaryType="nt:unstructured"
+                    to="translation_check"/>
+                <translation_check_to_legal_review
+                    from="translation_check"
+                    jcr:primaryType="nt:unstructured"
+                    to="legal_review"/>
+                <legal_review_to_publish_to_preview
+                    from="legal_review"
+                    jcr:primaryType="nt:unstructured"
+                    to="publish_to_preview"/>
+                <publish_to_preview_to_end
+                    from="publish_to_preview"
+                    jcr:primaryType="nt:unstructured"
+                    to="end"/>
+            </transitions>
+        </model>
+    </jcr:content>
+</jcr:root>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="sling:Folder">
+    <globalsites-default
+        jcr:primaryType="nt:unstructured"
+        jcr:title="Global Sites Translation Config"
+        sourceLanguage="en"
+        blueprintPath="/content/globalsites/language-masters/en"
+        localeRoots="[/content/globalsites/us/en,/content/globalsites/us/es,/content/globalsites/ca/en,/content/globalsites/ca/fr,/content/globalsites/latam/en,/content/globalsites/latam/es,/content/globalsites/latam/pt,/content/globalsites/latam/zh,/content/globalsites/latam/de]"
+        targetLanguageLocales="[es,fr,pt,zh,de]"
+        preferredTranslationTargets="[/content/globalsites/ca/fr,/content/globalsites/us/es]"
+        translationMethod="human"/>
+</jcr:root>

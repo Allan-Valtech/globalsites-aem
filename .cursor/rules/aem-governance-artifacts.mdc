@@ -1,0 +1,15 @@
+---
+description: Guide updates for translation, workflow, tags, OSGi, and conf
+alwaysApply: true
+---
+
+# AEM Governance Artifacts
+
+- Apply request-specific changes in the canonical AEM locations:
+  - Translation configs/projects under `ui.content/src/main/content/jcr_root/conf/**`
+  - Workflows under `ui.content/src/main/content/jcr_root/conf/**` or `/var/workflow` package paths
+  - Taxonomies/tags under `ui.content/src/main/content/jcr_root/content/cq:tags/**`
+  - OSGi configs under `ui.config/src/main/content/jcr_root/apps/**/osgiconfig/**`
+  - Policies/templates under `ui.content/src/main/content/jcr_root/conf/**/settings/wcm/**`
+- Prefer minimal, surgical edits that preserve existing node structure and ordering.
+- Keep `.content.xml` node types/properties valid for AEM package installation.

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        jcr:primaryType="cq:PageContent"
+        jcr:title="Global Sites Translation Projects (Sample)"
+        sling:resourceType="core/wcm/components/page/v3/page">
+        <metadata
+            jcr:primaryType="nt:unstructured"
+            configPath="/conf/globalsites/settings/cloudconfigs/translation/globalsites-default"
+            sourceRoot="/content/globalsites/language-masters/en"
+            note="Seeded sample project container for local SDK testing"/>
+    </jcr:content>
+    <en-to-ca-fr-and-us-es/>
+</jcr:root>

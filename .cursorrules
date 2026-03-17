@@ -1,0 +1,28 @@
+You are working in the AEMaaCS local SDK repository at `globalsites-aem`.
+
+Project targeting:
+- Make code/content changes in this repo, not in sibling repos.
+- Prefer AEM package artifacts under:
+  - `ui.content/src/main/content/jcr_root`
+  - `ui.apps/src/main/content/jcr_root`
+  - `ui.config/src/main/content/jcr_root`
+- Keep changes aligned to AEM content/config artifacts (`.content.xml`, policies, tags, workflows, OSGi configs).
+
+Global Sites structure:
+- Content root is `/content/globalsites`.
+- Blueprint is `/content/globalsites/language-masters/en`.
+- Regional live-copy roots:
+  - `/content/globalsites/us/{en,es}`
+  - `/content/globalsites/ca/{en,fr}`
+  - `/content/globalsites/latam/{en,es,pt,zh,de}`
+
+When implementing requests, prioritize:
+- MSM (blueprint/live copies and rollout-safe updates)
+- Translation configs/projects
+- Workflows
+- Taxonomies/tags
+- OSGi configs
+- `/conf` policies and template settings
+
+Local deployment command:
+- `mvn clean install -PautoInstallSinglePackage`
